@@ -1,0 +1,21 @@
+check,value
+raw rows with annual_inc <= 0,1667.0
+raw rows with dti < 0,2.0
+raw rows with dti = 999 (placeholder),135.0
+raw rows with dti > 100,2561.0
+raw rows with revol_util > 100,7343.0
+raw rows with int_rate <= 0,0.0
+raw rows with loan_amnt <= 0,0.0
+raw rows with fico high < low,0.0
+raw rows with last payment before issue,0.0
+policy-exception default rate (excluded),0.2768
+default rate WITHOUT maturity rule,0.1996
+loans WITHOUT maturity rule,1345350.0
+default rate WITH maturity rule,0.1494
+loans in final data,732629.0
+default rate if every unresolved mature loan defaulted,0.1504
+share of loans where EMI formula matches installment within $1,0.9997
+share where principal+interest+fees+recoveries = total_pymnt within $1,1.0
+unexplained dollars in income - loss = net gain,20.0
+missing dti in final data,0.0
+summary rows for Power BI,12766.0

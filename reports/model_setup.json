@@ -1,0 +1,28 @@
+{
+  "train_loans": 227957,
+  "test_loans": 504672,
+  "train_rate": 0.155,
+  "test_rate": 0.1469,
+  "low_cut": 0.1194,
+  "high_cut": 0.2167,
+  "features": [
+    "loan_amnt",
+    "term",
+    "log_income",
+    "loan_to_income",
+    "dti",
+    "fico",
+    "revol_util",
+    "delinq_2yrs",
+    "emp_years",
+    "home_ownership",
+    "verification_status",
+    "purpose"
+  ],
+  "lender_view_features": [
+    "int_rate",
+    "emi_to_income",
+    "sub_grade_no"
+  ],
+  "accuracy_if_nobody_flagged": 0.8531
+}

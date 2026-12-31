@@ -1,0 +1,7 @@
+step,reason,rows_before,rows_removed,rows_after
+Footer rows,"Summary/blank lines in the CSV, not loans",2260701,33,2260668
+Duplicate id,Same loan listed twice,2260668,0,2260668
+Credit-policy exceptions,Loans that LendingClub's own later policy would refuse; a different population,2260668,2749,2257919
+Loan not mature,Full term had not ended before Mar-2019 (avoids maturity bias),2257919,1524466,733453
+Result unknown,"Current, Late or In Grace Period even after full term",733453,824,732629
+No income,EMI-to-income cannot be calculated,732629,0,732629

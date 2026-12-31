@@ -1,0 +1,10 @@
+group,loans_repaid,wrongly_flagged_high,split
+1. <40k,72660,0.2806,income_band
+2. 40-60k,113846,0.0815,income_band
+3. 60-80k,95253,0.0385,income_band
+4. 80-120k,93424,0.0204,income_band
+5. 120k+,55366,0.0084,income_band
+MORTGAGE,207154,0.0386,home_ownership
+OTHER,2,0.0,home_ownership
+OWN,46837,0.106,home_ownership
+RENT,176556,0.1289,home_ownership

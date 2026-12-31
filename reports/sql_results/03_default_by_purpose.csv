@@ -1,0 +1,15 @@
+risk_rank,purpose,loans,default_rate_pct,points_vs_average,size_flag
+1,small_business,9294,24.28,9.34,ok
+2,renewable_energy,552,19.57,4.62,SMALL GROUP
+3,moving,5186,19.44,4.5,ok
+4,house,3213,18.89,3.95,ok
+5,medical,7992,17.35,2.41,ok
+6,educational,326,17.18,2.24,SMALL GROUP
+7,other,39511,17.01,2.07,ok
+8,vacation,4753,16.07,1.13,ok
+9,debt_consolidation,419076,15.76,0.82,ok
+10,major_purchase,15276,13.29,-1.65,ok
+11,home_improvement,42685,13.18,-1.77,ok
+12,credit_card,174115,12.4,-2.54,ok
+13,wedding,2290,12.14,-2.8,ok
+14,car,8360,11.9,-3.04,ok

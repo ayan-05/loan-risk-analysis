@@ -1,0 +1,7 @@
+model,auc,auc_36m_only,brier,avg_predicted,actual_rate,auc_train,share_flagged,precision,recall,accuracy
+Baseline: same risk for everyone,0.5,0.5,0.1254,0.155,0.1469,,,,,
+Baseline: grade only,0.6632,0.6623,0.1199,0.1388,0.1469,,,,,
+"Logistic, application data",0.6431,0.6412,0.1215,0.1359,0.1469,0.6761,0.0965,0.2665,0.1751,0.8081
+"Tree model, application data",0.6464,0.6447,0.1213,0.1359,0.1469,0.6882,0.0988,0.2684,0.1805,0.8074
+"Logistic, plus grade and rate",0.6733,0.6723,0.1202,0.1247,0.1469,0.6875,0.0906,0.3015,0.186,0.8172
+"Tree model, plus grade and rate",0.6781,0.6773,0.1196,0.1255,0.1469,0.6991,0.0945,0.303,0.195,0.8159

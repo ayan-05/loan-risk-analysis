@@ -1,0 +1,11 @@
+stat,value
+cramers_v,0.0911
+rate_heavy,0.1951
+rate_light,0.1165
+risk_diff_points,7.8594
+ci_low,7.6414
+ci_high,8.0773
+n_heavy,209503.0
+n_light,211353.0
+within_grade_gap_min,1.8439
+within_grade_gap_max,15.5052

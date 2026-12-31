@@ -1,0 +1,33 @@
+feature,coef,odds_ratio
+cat__purpose_credit_card,-0.4979,0.6078
+cat__home_ownership_MORTGAGE,-0.3838,0.6813
+num__fico,-0.3725,0.689
+cat__verification_status_Verified,-0.3494,0.7051
+cat__purpose_car,-0.3468,0.7069
+cat__home_ownership_OWN,-0.3341,0.716
+cat__verification_status_Not Verified,-0.315,0.7298
+cat__purpose_wedding,-0.2889,0.7491
+cat__purpose_major_purchase,-0.2799,0.7559
+cat__purpose_debt_consolidation,-0.2753,0.7593
+cat__verification_status_Source Verified,-0.2697,0.7636
+cat__home_ownership_RENT,-0.2236,0.7996
+num__log_income,-0.1955,0.8224
+cat__purpose_home_improvement,-0.1249,0.8825
+cat__purpose_house,-0.0453,0.9557
+num__delinq_2yrs,-0.0158,0.9843
+cat__home_ownership_infrequent_sklearn,0.0074,1.0074
+num__emp_years,0.0092,1.0093
+num__revol_util,0.0177,1.0179
+num__missingindicator_revol_util,0.0178,1.018
+cat__purpose_moving,0.0203,1.0205
+cat__purpose_renewable_energy,0.0322,1.0327
+cat__purpose_vacation,0.0333,1.0338
+cat__purpose_educational,0.041,1.0418
+num__missingindicator_emp_years,0.0533,1.0548
+cat__purpose_medical,0.0759,1.0789
+cat__purpose_other,0.0812,1.0845
+num__loan_amnt,0.0846,1.0883
+num__dti,0.1006,1.1058
+num__loan_to_income,0.1139,1.1207
+num__term,0.3428,1.4088
+cat__purpose_small_business,0.6412,1.8988

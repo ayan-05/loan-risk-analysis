@@ -1,0 +1,10 @@
+field,decision
+term,Text ' 36 months' changed to the number 36
+emp_length,'< 1 year' = 0 and '10+ years' = 10; missing stays missing (it may mean no job)
+"issue_d, last_pymnt_d",Text 'Dec-2015' changed to dates (first day of the month)
+loan_amnt vs funded_amnt,"2,065 loans received less than requested; all money figures use funded_amnt"
+home_ownership,Rare values ANY and NONE joined into OTHER
+Joint applications,874 mature joint loans use the joint income and joint DTI
+dti,"0 values below 0 or above 100 set to missing, loan kept"
+annual_inc outliers,"Very high incomes are kept (they can be real); medians and bands are used so they do not distort results, and the model uses log income"
+revol_util > 100,Kept: a card can be over its limit

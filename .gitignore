@@ -1,0 +1,17 @@
+# Raw data and large files (rebuild them with: python run_all.py)
+data/raw/*
+data/processed/*
+!data/processed/portfolio_summary.csv
+!**/.gitkeep
+*.db
+*.parquet
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Private study notes, resume text and secrets
+my_notes/
+.env
+~$*
